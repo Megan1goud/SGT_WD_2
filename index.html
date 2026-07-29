@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CalcVerse | Premium Calculator</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background">
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+</div>
+
+<div class="calculator">
+
+<div class="top">
+
+<div class="logo">
+<i class="fa-solid fa-calculator"></i>
+<h2>CalcVerse</h2>
+</div>
+
+<p>Premium Smart Calculator</p>
+
+</div>
+
+<div class="display">
+
+<input type="text" id="screen" readonly placeholder="0">
+
+</div>
+
+<div class="buttons">
+
+<button class="special" onclick="clearScreen()">AC</button>
+
+<button class="special" onclick="deleteLast()">DEL</button>
+
+<button class="special" onclick="append('%')">%</button>
+
+<button class="operator" onclick="append('/')">
+<i class="fa-solid fa-divide"></i>
+</button>
+
+<button onclick="append('7')">7</button>
+
+<button onclick="append('8')">8</button>
+
+<button onclick="append('9')">9</button>
+
+<button class="operator" onclick="append('*')">
+<i class="fa-solid fa-xmark"></i>
+</button>
+
+<button onclick="append('4')">4</button>
+
+<button onclick="append('5')">5</button>
+
+<button onclick="append('6')">6</button>
+
+<button class="operator" onclick="append('-')">
+<i class="fa-solid fa-minus"></i>
+</button>
+
+<button onclick="append('1')">1</button>
+
+<button onclick="append('2')">2</button>
+
+<button onclick="append('3')">3</button>
+
+<button class="operator" onclick="append('+')">
+<i class="fa-solid fa-plus"></i>
+</button>
+
+<button onclick="append('0')">0</button>
+
+<button onclick="append('.')">.</button>
+
+<button onclick="append('(')">(</button>
+
+<button onclick="append(')')">)</button>
+
+<button class="equal" onclick="calculate()">=</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
